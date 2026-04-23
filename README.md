@@ -4,7 +4,7 @@ Database snapshot containing voting records (actas) from Peru's National Office 
 
 ## Contents
 
-This backup (`onpe_actas_202604202000.backup`) is a PostgreSQL database containing:
+This backup (`onpe_actas_202604201658.backup`) is a PostgreSQL database containing:
 
 ### `actas` Table
 
@@ -46,10 +46,10 @@ Tracks failed fetch attempts for polling stations that could not be retrieved.
 createdb onpe_actas
 
 # Restore from backup
-pg_restore --dbname=onpe_actas onpe_actas_202604202000.backup
+pg_restore --dbname=onpe_actas onpe_actas_202604201658.backup
 
 # Or for verbose output to monitor progress
-pg_restore --verbose --dbname=onpe_actas onpe_actas_202604202000.backup
+pg_restore --verbose --dbname=onpe_actas onpe_actas_202604201658.backup
 ```
 
 ### Alternative: Custom Format Restore
@@ -57,7 +57,7 @@ pg_restore --verbose --dbname=onpe_actas onpe_actas_202604202000.backup
 If using a custom format backup:
 
 ```bash
-pg_restore -Fc onpe_actas_202604202000.backup | psql -U postgres -d onpe_actas
+pg_restore -Fc onpe_actas_202604201658.backup | psql -U postgres -d onpe_actas
 ```
 
 ## Data Source
